@@ -1,4 +1,4 @@
-# Features implemented so far
+_Features implemented so far_
 
   * Capture PWM channels (up to 8 channels)
   * Capture PPM stream (up to 8 channels)
