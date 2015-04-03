@@ -5,7 +5,7 @@ _FAQ and some possible problems_
 First ensure the (female) headers are all soldered in place, that should make the following task easier.
 Then, for each header, use a knife to chop off two corners of one side.
 **It is important that you choose the right side:**
-This side is shown of the PCB images on the [RCReceiverShield RC Receiver Shield wiki](https://github.com/Eliasvan/rx-joystick-arduino/wiki/RCReceiverShield).
+This side is shown of the PCB images on the [RC Receiver Shield wiki](https://github.com/Eliasvan/rx-joystick-arduino/wiki/RC_Receiver_Shield).
 
 
 ### "My RC receiver has more than 8 output channels." 
