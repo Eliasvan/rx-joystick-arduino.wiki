@@ -87,7 +87,7 @@ Using "CHs" mode and capturing channel 1, 3, 4 and 5 of RC receiver.
 
   * Get the latest [Arduino software](http://arduino.cc/en/Main/Software) (your distribution may even have packaged it). This will be used to compile code and flash it on the Arduino's microprocessor.
   * Connect the Arduino with your computer using the USB cable.
-  * Open the installed program and load the file "`RC_receiver.ino`" located at "/Software/Arduino/".
+  * Open the installed program and load the file "`RC_receiver.ino`" located at ["/Software/Arduino/"](https://github.com/Eliasvan/rx-joystick-arduino/tree/master/Software/Arduino/).
   * Click on the upload icon. If all went right, the program should report:
 {{{
 Upload done.
@@ -102,7 +102,7 @@ Make sure the following dependencies are installed on your computer:
   * [pyserial](http://pypi.python.org/pypi/pyserial)
   * [python-uinput](http://pypi.python.org/pypi/python-uinput)
   This last one only works on Linux, in the future a dummy class will be made to print all received controls, if the python `uinput` module is not found.
-  * The `serialToJoystick.py` program, located at "/Software/Computer/"
+  * The `serialToJoystick.py` program, located at ["/Software/Computer/"](https://github.com/Eliasvan/rx-joystick-arduino/tree/master/Software/Computer/)
 
 
 # Usage
@@ -186,7 +186,7 @@ Created a joystick device named '<your joystick name>'.
 
 ### Games, configuration files
 
-Joystick configuration files for various applications are released under "`/Software/Computer/ThirdPartyConfigurations/`".
+Joystick configuration files for various applications are released under ["/Software/Computer/ThirdPartyConfigurations/"](https://github.com/Eliasvan/rx-joystick-arduino/tree/master/Software/Computer/ThirdPartyConfigurations/).
 Look in the folder corresponding with an application for the "`Readme.txt`" file to get more info/instructions.
 
 Currently available:
