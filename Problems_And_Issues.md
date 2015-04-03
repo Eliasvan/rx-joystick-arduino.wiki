@@ -11,7 +11,7 @@ This side is shown of the PCB images on the [RC Receiver Shield wiki](https://gi
 ### "My RC receiver has more than 8 output channels." 
 
 In that case, if you're planning to use 8 or less channels, it will still work:
-you need to connect it with the Arduino in the way described on the InstallationAndUsage wiki.
+you need to connect it with the Arduino in the way described on the [Installation And Usage wiki](https://github.com/Eliasvan/rx-joystick-arduino/wiki/Installation_And_Usage).
 
 What follows, assumes you want to effetely use more than 8 channels.
 
